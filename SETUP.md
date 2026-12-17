@@ -112,7 +112,7 @@ brew install gh
 The instructions for adding your SSH key to GitHub are here:
 [https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account)
 
-The following is sample terminal session where I generated a new SSH key that
+The sample terminal session shows a new SSH key being generated that
 was subsequently uploaded and added to GitHub:
 
-![ssh key generation](./docs/ssh-key.png)
+![ssh key generation](./images/ssh-key.png)
