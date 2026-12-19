@@ -150,6 +150,11 @@ The terminal session below shows `make` in action:
 `make` is a powerful and useful tool. You can learn more about it
 at [gnu.org](https://www.gnu.org/software/make/manual/).
 
+## Finishing up
 
-
+The goal of this lab is to get you setup to accept, implement, and submit, all
+the rest of the assignments in MCTR 294. At this point you should have all the
+tools installed, and we have used some of them to build a sample program and
+`Makefile`. All that remains is to submit your work, as shown in the terminal
+session below:
 
