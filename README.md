@@ -34,7 +34,7 @@ shows the files in the `hello-world` repository. Notice that files are the
 same as in the GitHub repository online.
 
 One of the underlying principles of Unix, the precursor or Linux, is that
-"everything is a file". Not surpising then, that Linux has many commands that
+"everything is a file". Not surprising then, that Linux has many commands that
 work with files. the `mkdir` command in the figure creates a new directory
 named `labs`, and the `mv` command [moves](https://man7.org/linux/man-pages/man1/mv.1.html) the `hello-world` directory and its contents into `labs`.
 Finally, `ls -lR` commands means "list the contents of `.` recursively using
@@ -158,3 +158,23 @@ tools installed, and we have used some of them to build a sample program and
 `Makefile`. All that remains is to submit your work, as shown in the terminal
 session below:
 
+![commit](./images/commit.png)
+
+Remember that we started off by accepting and downloading a repository from
+GitHub. The `git status` command shows what we have changed: we modified
+`main.cpp`, and we added the 3 files `hello.cpp`, `hello.h`, and `Makefile`.
+These files are marked as *Untracked* by git because they are not officially
+part of the repository. We use the `git add` command to tell git that we want
+to keep the changes we made. `git commit` bundles the changes into a signed
+database record, so that we can track the changes and move them around.
+
+The `git config` commands are only needed once. You will probably have to
+execute these commands if this is the first time you're using git.
+Once the commit has been made, we upload it to GitHub:
+
+![push](./images/push.png)
+
+Once you push your commits you can confirm that they show up in the GitHub
+repository.
+
+Congratulations! You are now ready to program!
