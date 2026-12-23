@@ -116,3 +116,18 @@ The sample terminal session shows a new SSH key being generated that
 was subsequently uploaded and added to GitHub:
 
 ![ssh key generation](./images/ssh-key.png)
+
+Notice that the key is placed in the directory `~/.ssh`. In Linux, path names
+can be relative or absolute. The absolute path to my home directory is
+`/home/rcunrau`. Wherever you are, `.` (or nothion) is the relative pathname of
+the current directory. The *print working directory* (`pwd`) command shows the
+current directory is my home directory. Linux has two shortcuts to your home
+directory: `~` and `$HOME`. The absolute path to `.ssh` is therefore
+`/home/rcunrau/.ssh`.
+
+Other fun facts: files prefixed with a `.` (like `.ssh`) are *hidden*, which
+means that the *list* command (`ls`) won't show them unless you add the `-a`
+(all) argument. `ls -a` will also show the current directory as `.`, and its
+parent as `..`. Also, the root of the filesystem is `/`. You can get there
+by absolute path (`cd /`) or relative path (`cd ../..`).
+
